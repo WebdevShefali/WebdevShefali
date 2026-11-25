@@ -14,9 +14,9 @@
 
 ## ✍️ Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Web Development Learning Path for 2027](https://shefali.dev/web-development-learning-path/)
 - [What Are The Top Software Testing Tools Every QA Team Should Know](https://shefali.dev/software-testing-tools/)
 - [18 VS Code Shortcuts and Settings  That Save Time](https://shefali.dev/vs-code-shortcuts/)
-- [17 GitHub Repositories to Learn AI](https://shefali.dev/github-repositories-to-learn-ai/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🏆 GitHub Trophies
