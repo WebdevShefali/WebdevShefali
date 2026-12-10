@@ -14,9 +14,9 @@
 
 ## ✍️ Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [16 Websites I Wish I Knew When I Started Learning Tech](https://shefali.dev/useful-websites-for-developers/)
 - [Web Development Learning Path for 2027](https://shefali.dev/web-development-learning-path/)
 - [What Are The Top Software Testing Tools Every QA Team Should Know](https://shefali.dev/software-testing-tools/)
-- [18 VS Code Shortcuts and Settings  That Save Time](https://shefali.dev/vs-code-shortcuts/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🏆 GitHub Trophies
