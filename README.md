@@ -14,9 +14,9 @@
 
 ## ✍️ Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [8 Free AI APIs You Can Integrate Into Your Apps](https://shefali.dev/free-ai-apis/)
 - [16 Websites I Wish I Knew When I Started Learning Tech](https://shefali.dev/useful-websites-for-developers/)
 - [Web Development Learning Path for 2027](https://shefali.dev/web-development-learning-path/)
-- [What Are The Top Software Testing Tools Every QA Team Should Know](https://shefali.dev/software-testing-tools/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🏆 GitHub Trophies
